@@ -29,6 +29,6 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./build
-          publish_branch: main
-          force_orphan: true
+          publish_branch: gh-pages
+          force_orphan: false
           cname: ''  # 如果有自定义域名，这里填写
